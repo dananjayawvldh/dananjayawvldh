@@ -1,10 +1,10 @@
 
 <!-- ================= PROFILE HEADER ================= -->
 
-<p align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="40" height="40" alt="DW Logo"/>
-  <img src="./name.svg" width="368" height="40" alt="DANANJAYA WICKRAMARACHCHI"/>
-</p>
+<h3 align="center">
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="30" height="30" alt="DW Logo"/>
+  &nbsp;<sub>DANANJAYA WICKRAMARACHCHI</sub>
+</h3>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
 
