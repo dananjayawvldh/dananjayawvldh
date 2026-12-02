@@ -2,18 +2,8 @@
 <!-- ================= PROFILE HEADER ================= -->
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://res.cloudinary.com/z9mdashc/image/upload/c_fit,w_45,h_45/c_pad,w_560,h_48,g_west,b_transparent/l_text:Arial_28_bold:DANANJAYA%20WICKRAMARACHCHI,co_rgb:e6edf3/fl_layer_apply,g_west,x_62/f_png/v1785056623/FAVICON_y19cmi.png"/>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://res.cloudinary.com/z9mdashc/image/upload/c_fit,w_45,h_45/c_pad,w_560,h_48,g_west,b_transparent/l_text:Arial_28_bold:DANANJAYA%20WICKRAMARACHCHI,co_rgb:24292f/fl_layer_apply,g_west,x_62/f_png/v1785056623/FAVICON_y19cmi.png"/>
-    <img
-      src="https://res.cloudinary.com/z9mdashc/image/upload/c_fit,w_45,h_45/c_pad,w_560,h_48,g_west,b_transparent/l_text:Arial_28_bold:DANANJAYA%20WICKRAMARACHCHI,co_rgb:24292f/fl_layer_apply,g_west,x_62/f_png/v1785056623/FAVICON_y19cmi.png"
-      width="520"
-      alt="Dananjaya Wickramarachchi"/>
-  </picture>
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="40" height="40" alt="DW Logo"/>
+  <img src="./name.svg" width="368" height="40" alt="DANANJAYA WICKRAMARACHCHI"/>
 </p>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
