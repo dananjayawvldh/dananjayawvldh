@@ -1,10 +1,8 @@
-
 <!-- ================= PROFILE HEADER ================= -->
 
-<h3 align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="30" height="30" alt="DW Logo"/>
-  &nbsp;<sub>DANANJAYA WICKRAMARACHCHI</sub>
-</h3>
+<p align="center">
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796239972/New_Project_b8pnqi.png" width="180" alt="Dananjaya Logo"/>
+</p>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
 
@@ -200,7 +198,7 @@ Technology:
 
 <p align="center">
   <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
-    <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="65" alt="Personal Brand Logo"/>
+    <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796239972/New_Project_b8pnqi.png" width="90" alt="Personal Brand Logo"/>
   </a>
 </p>
 
