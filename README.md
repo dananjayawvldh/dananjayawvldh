@@ -1,16 +1,10 @@
 
 <!-- ================= PROFILE HEADER ================= -->
 
-<table align="center">
-  <tr>
-    <td valign="middle" align="center">
-      <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="45" alt="Personal Logo"/>
-    </td>
-    <td valign="middle" align="center">
-      <h1>DANANJAYA WICKRAMARACHCHI</h1>
-    </td>
-  </tr>
-</table>
+<h3 align="center">
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="35" align="middle" alt="Personal Logo"/>
+  &nbsp; DANANJAYA WICKRAMARACHCHI
+</h3>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
 
@@ -183,10 +177,10 @@ Technology:
 
 <p align="center">
   <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
-    <img src="https://img.shields.io/badge/Personal_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Personal_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Personal Portfolio"/>
   </a>
   <a href="https://github.com/dananjayawvldh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
