@@ -1,30 +1,16 @@
-<!-- ================= PROFILE HEADER ================= -->
+<!-- ================= COMPACT PROFILE HEADER ================= -->
 
 <p align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796240265/New_Project_1_ahk7lw.png" width="180" alt="Dananjaya Logo"/>
-</p>
-
-<!-- ================= ANIMATED INTRODUCTION ================= -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
-</p>
-
-<!-- ================= HERO SECTION ================= -->
-
-<p align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1789121603/New_Project_5_hindcw.png" width="100%" alt="Cybersecurity Portfolio Hero"/>
-</p>
-
-<!-- ================= PROFESSIONAL BADGES ================= -->
-
-<p align="center">
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796239972/New_Project_b8pnqi.png" width="290" alt="Dananjaya Personal Brand"/>
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=32&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
+  <br/>
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1789121603/New_Project_5_hindcw.png" width="100%" alt="Cybersecurity Portfolio Hero"/>
+  <br/>
   <img src="https://img.shields.io/badge/Cybersecurity-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=black"/>
   <img src="https://img.shields.io/badge/Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ethical_Hacking-181717?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
-
-<p align="center">
+  <br/>
   <img src="https://komarev.com/ghpvc/?username=dananjayawvldh&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
   <img src="https://img.shields.io/github/followers/dananjayawvldh?label=Followers&style=for-the-badge&color=00D9FF&logo=github"/>
 </p>
@@ -161,9 +147,7 @@ Technology:
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dananjayawvldh&theme=github_dark" alt="GitHub Contribution Activity"/>
-</p>
-
-<p align="center">
+  <br/>
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dananjayawvldh&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
@@ -187,10 +171,8 @@ Technology:
 <!-- ================= PERSONAL MOTTO ================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=LEARN.+BUILD.+BREAK+ETHICALLY.+SECURE.;Never+Stop+Learning.;Never+Stop+Building." alt="Personal Motto"/>
-</p>
-
-<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=30&lines=LEARN.+BUILD.+BREAK+ETHICALLY.+SECURE.;Never+Stop+Learning.;Never+Stop+Building." alt="Personal Motto"/>
+  <br/>
   <b>Building a secure digital future, one step at a time.</b>
 </p>
 
@@ -198,12 +180,8 @@ Technology:
 
 <p align="center">
   <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
-    <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796239972/New_Project_b8pnqi.png" width="90" alt="Personal Brand Logo"/>
+    <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796239972/New_Project_b8pnqi.png" width="150" alt="Personal Brand Logo"/>
   </a>
-</p>
-
-<!-- ================= FOOTER ================= -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00D9FF&height=120&section=footer" width="100%" alt="Footer"/>
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00D9FF&height=80&section=footer" width="100%" alt="Footer"/>
 </p>
