@@ -1,10 +1,16 @@
 
 <!-- ================= PROFILE HEADER ================= -->
 
-<h1 align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="45" align="middle" alt="Personal Logo"/>
-  &nbsp; DANANJAYA WICKRAMARACHCHI
-</h1>
+<table align="center">
+  <tr>
+    <td valign="middle" align="center">
+      <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="45" alt="Personal Logo"/>
+    </td>
+    <td valign="middle" align="center">
+      <h1>DANANJAYA WICKRAMARACHCHI</h1>
+    </td>
+  </tr>
+</table>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
 
@@ -37,13 +43,13 @@
 
 ## 👨‍💻 About Me
 
-I am a **Network Security & Ethical Hacking Undergraduate** 
-at the National Institute of Business Management (NIBM), 
+I am a **Network Security & Ethical Hacking Undergraduate**
+at the National Institute of Business Management (NIBM),
 Sri Lanka.
 
-Passionate about cybersecurity, computer networking, 
-Linux systems and emerging technologies. Committed to 
-continuous learning, practical experience and building 
+Passionate about cybersecurity, computer networking,
+Linux systems and emerging technologies. Committed to
+continuous learning, practical experience and building
 a secure digital future.
 
 - 🎓 Network Security & Ethical Hacking Undergraduate
@@ -55,7 +61,7 @@ a secure digital future.
 - 🌱 Always Learning and Improving
 - 📍 Sri Lanka
 
-> "Beyond the Firewall. Within the Code."
+> Beyond the Firewall. Within the Code.
 
 ---
 
@@ -154,7 +160,7 @@ Technology:
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=dananjayawvldh&theme=github-dark-blue&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak"/>
+  <img width="90%" src="https://streak-stats.demolab.com?user=dananjayawvldh&theme=github-dark-blue&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Contribution Streak"/>
 </p>
 
 <!-- ================= CONTRIBUTION ACTIVITY ================= -->
@@ -199,7 +205,9 @@ Technology:
 <!-- ================= PERSONAL BRAND LOGO ================= -->
 
 <p align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="65" alt="Personal Brand Logo"/>
+  <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
+    <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1785056623/FAVICON_y19cmi.png" width="65" alt="Personal Brand Logo"/>
+  </a>
 </p>
 
 <!-- ================= FOOTER ================= -->
