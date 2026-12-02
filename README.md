@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796239972/New_Project_b8pnqi.png" width="280" alt="Dananjaya Personal Brand Logo"/>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=55&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=90&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
   <br/>
   <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1789121603/New_Project_5_hindcw.png" width="95%" alt="Cybersecurity Portfolio Hero"/>
   <br/><br/>
