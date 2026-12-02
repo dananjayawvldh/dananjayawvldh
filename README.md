@@ -1,7 +1,7 @@
 <!-- ================= PROFILE HEADER ================= -->
 
 <p align="center">
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796239972/New_Project_b8pnqi.png" width="180" alt="Dananjaya Logo"/>
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796240265/New_Project_1_ahk7lw.png" width="180" alt="Dananjaya Logo"/>
 </p>
 
 <!-- ================= ANIMATED INTRODUCTION ================= -->
