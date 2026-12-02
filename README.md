@@ -5,7 +5,7 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=90&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
   <br/>
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1789121603/New_Project_5_hindcw.png" width="95%" alt="Cybersecurity Portfolio Hero"/>
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796242313/New_Project_2_w8sqvc.png" width="95%" alt="Cybersecurity Portfolio Hero"/>
   <br/><br/>
   <img src="https://img.shields.io/badge/Cybersecurity-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=black"/>
   <img src="https://img.shields.io/badge/Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
