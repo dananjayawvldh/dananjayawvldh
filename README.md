@@ -5,12 +5,19 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=90&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/>
   <br/>
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1789121603/New_Project_5_hindcw.png" width="95%" alt="Cybersecurity Portfolio Hero"/>
+
+  <!-- NEW HERO IMAGE -->
+
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/v1796363814/Cybersecurity_Red_Team_Director_Portrait-Photoroom_tzubnb.png" width="95%" alt="Cybersecurity Portfolio Hero"/>
+
   <br/><br/>
+
   <img src="https://img.shields.io/badge/Cybersecurity-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=black"/>
   <img src="https://img.shields.io/badge/Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ethical_Hacking-181717?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+
   <br/><br/>
+
   <img src="https://komarev.com/ghpvc/?username=dananjayawvldh&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
   <img src="https://img.shields.io/github/followers/dananjayawvldh?label=Followers&style=for-the-badge&color=00D9FF&logo=github"/>
 </p>
@@ -160,7 +167,7 @@ Technology:
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
+  <a href="https://dananjayawvldh.github.io/cyber-portfolio/">
     <img src="https://img.shields.io/badge/Personal_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Personal Portfolio"/>
   </a>
   <a href="https://github.com/dananjayawvldh">
@@ -181,7 +188,7 @@ Technology:
 <!-- ================= PERSONAL BRAND LOGO ================= -->
 
 <p align="center">
-  <a href="https://wvldhdananjaya-drvincenzo.github.io/dananjayacybersec-portfolio/">
+  <a href="https://dananjayawvldh.github.io/cyber-portfolio/">
     <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796239972/New_Project_b8pnqi.png" width="140" alt="Personal Brand Logo"/>
   </a>
 </p>
