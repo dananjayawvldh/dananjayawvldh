@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796239972/New_Project_b8pnqi.png" width="260" alt="Dananjaya Personal Brand Logo"/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=85&lines=Cybersecurity+Undergraduate;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Linux+%26+Open+Source+Enthusiast;Beyond+the+Firewall.+Within+the+Code." alt="Animated Introduction"/><br/>
-  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796363814/Cybersecurity_Red_Team_Director_Portrait-Photoroom_tzubnb.png" width="58%" alt="Cybersecurity Portfolio Hero"/><br/>
+  <img src="https://res.cloudinary.com/z9mdashc/image/upload/e_trim/v1796363814/Cybersecurity_Red_Team_Director_Portrait-Photoroom_tzubnb.png" width="30%" alt="Cybersecurity Portfolio Hero"/><br/>
   <img src="https://img.shields.io/badge/Cybersecurity-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=black"/>
   <img src="https://img.shields.io/badge/Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ethical_Hacking-181717?style=for-the-badge&logo=kalilinux&logoColor=white"/><br/>
